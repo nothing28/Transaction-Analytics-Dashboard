@@ -1,5 +1,5 @@
 # Transaction-Analytics-Dashboard
-## 2. Project Workflow
+##  Project Workflow
 
 ### Step 1: Raw Transaction Dataset
 - CSV / Excel
